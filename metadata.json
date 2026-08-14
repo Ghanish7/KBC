@@ -1,0 +1,6 @@
+{
+  "name": "Kaun Banega Crorepati",
+  "description": "An authentic Kaun Banega Crorepati (KBC) quiz experience with lifelines, prize ladder, Fastest Finger First, and audio effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
